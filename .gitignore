@@ -9,7 +9,6 @@ yarn.lock
 pnpm-lock.yaml
 
 # Environment variables
-.env
 .env.*.local
 
 # Logs
@@ -49,3 +48,4 @@ Thumbs.db
 
 # Optional: if using Docker
 docker-compose.override.yml
+config.bat
